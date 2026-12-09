@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Technology and artificial intelligence illustration</title>
+  <desc id="desc">A stylized glowing circuit network surrounding an AI chip, with connected nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101b3a"/>
+      <stop offset="100%" stop-color="#263f72"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#53d8fb"/>
+      <stop offset="100%" stop-color="#8b7cff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="520" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#64cfff" stroke-width="4" stroke-linecap="round" opacity=".8">
+    <path d="M130 120H270V190H340"/>
+    <path d="M770 120H630V190H560"/>
+    <path d="M130 400H270V330H340"/>
+    <path d="M770 400H630V330H560"/>
+    <path d="M450 55V145M450 375V465"/>
+    <path d="M75 260H285M615 260H825"/>
+  </g>
+  <g fill="#8be9ff" filter="url(#glow)">
+    <circle cx="130" cy="120" r="8"/><circle cx="770" cy="120" r="8"/>
+    <circle cx="130" cy="400" r="8"/><circle cx="770" cy="400" r="8"/>
+    <circle cx="450" cy="55" r="8"/><circle cx="450" cy="465" r="8"/>
+    <circle cx="75" cy="260" r="8"/><circle cx="825" cy="260" r="8"/>
+  </g>
+  <g filter="url(#glow)">
+    <rect x="340" y="150" width="220" height="220" rx="28" fill="#14284e" stroke="url(#chip)" stroke-width="7"/>
+    <rect x="375" y="185" width="150" height="150" rx="18" fill="url(#chip)" opacity=".18" stroke="#8be9ff" stroke-width="2"/>
+  </g>
+  <g stroke="#8be9ff" stroke-width="5" stroke-linecap="round">
+    <path d="M390 135V150M430 135V150M470 135V150M510 135V150"/>
+    <path d="M390 370V385M430 370V385M470 370V385M510 370V385"/>
+    <path d="M325 195H340M325 235H340M325 275H340M325 315H340"/>
+    <path d="M560 195H575M560 235H575M560 275H575M560 315H575"/>
+  </g>
+  <text x="450" y="260" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="58" font-weight="700">AI</text>
+  <text x="450" y="300" text-anchor="middle" fill="#c9f5ff" font-family="Arial, sans-serif" font-size="17" letter-spacing="4">CONNECTED IDEAS</text>
+  <g fill="#b8eaff" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="95" font-size="19" letter-spacing="5">TECHNOLOGY</text>
+    <text x="450" y="438" font-size="19" letter-spacing="5">IMAGINE • CREATE • INNOVATE</text>
+  </g>
+</svg>
